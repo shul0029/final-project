@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+
+/* Set custom variables here */
+:root {
+--fb-blue: #002a38; 
+--fb-blue-rgb:0, 42, 56 ; 
+--fb-green: #d2dc62;
+--fb-green-rgb: 210, 220, 98;
+--fb-red: #ee583f;
+--fb-red-rgb: 238, 88, 63;
+--fb-light: #f6f3ed;
+--fb-light-rgb: 246, 243, 237;
+
+
+
+/* overrides */
+
+--bs-primary: var(--fb-blue);
+--bs-primary-rgb: var(--fb-blue-rgb);
+--bs-secondary: var(--fb-green);
+--bs-secondary-rgb: var(--fb-green-rgb);
+--bs-tertiary: var(--fb-red);
+--bs-tertiary-rgb: var(--fb-red-rgb);
+}
+
+#banner {
+  height: 700px;
+  background-image: url(../images/home-banner-lg.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.navbar-nav{
+
+  --bs-nav-link-hover-color: var(--fb-green);
+  --bs-nav-link-hover-color-rgb: var(--fb-green-rgb);
+}
+
+
+.btn-primary {
+--bs-btn-primary: var(--fb-blue);
+--bs-btn-primary-rgb: var(--fb-blue-rgb);
+--bs-btn-bg: var(--fb-blue);
+--bs-btn-bg-rgb: var(--fb-blue-rgb);
+--bs-btn-border-color: var(--fb-blue);
+--bs-btn-border-color-rgb: var(--fb-blue-rgb);
+font-family: "Kanit";
+}
+
+.btn-secondary {
+--bs-btn-secondary: var(--fb-red);
+--bs-btn-secondary-rgb: var(--fb-red-rgb);
+--bs-btn-bg: var(--fb-red);
+--bs-btn-bg-rgb: var(--fb-red-rgb);
+--bs-btn-border-color: var(--fb-red);
+--bs-btn-border-color-rgb: var(--fb-red-rgb);
+font-family: "Kanit";
+}
+
+
+h1, h2, h3, h4{
+  font-family: "Kanit";
+}
+
+h5, p {
+  font-family: "Ubuntu";
+}
+
+.card-title{
+  font-family: "kanit";
+}
