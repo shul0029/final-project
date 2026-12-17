@@ -2,7 +2,7 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
 
-
+@import url('animate.css');
 /* Set custom variables here */
 :root {
 --fb-blue: #002a38; 
@@ -13,6 +13,12 @@
 --fb-red-rgb: 238, 88, 63;
 --fb-light: #f6f3ed;
 --fb-light-rgb: 246, 243, 237;
+--fb-light-blue: #B2D9DE;
+--fb-light-blue-rgb: 178, 217, 222;
+--fb-dark-green: #085E51;
+--fb-dark-green-rgb: 8, 94, 81;
+--fb-light-grey: #EEEEEE;
+--fb-light-grey-rgb: 238, 238, 238;
 
 
 
@@ -24,9 +30,17 @@
 --bs-secondary-rgb: var(--fb-green-rgb);
 --bs-tertiary: var(--fb-red);
 --bs-tertiary-rgb: var(--fb-red-rgb);
+--bs-info: var(--fb-light-blue);
+--bs-info-rgb: var(--fb-light-blue-rgb);
+--bs-heading-color: var(--fb-dark-green);
+--bs-heading-color-rgb: var(--fb-dark-green-rgb);
+--bs-empahsis: var(--fb-light-grey);
+--bs-empahsis-rgb: var(--fb-light-grey-rgb);
+--bs-success: var(--fb-light);
+--bs-success-rgb: var(--fb-light-rgb);
 }
 
-#banner {
+.banner-home {
   height: 700px;
   background-image: url(../images/home-banner-lg.png);
   background-repeat: no-repeat;
@@ -34,8 +48,45 @@
   background-size: cover;
 }
 
-.navbar-nav{
+.banner-request {
+  position: relative;
+  min-height: 500px;
+}
 
+.banner-img{
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+  display: block;
+}
+
+.banner-content {
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+width:90%;
+  
+}
+
+.banner-donate{
+    height: 700px;
+  background-image: url(../images/donate-lg.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+/* .map {
+    height: 250px;
+image: url(../images/map-lg.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+} */
+
+.navbar-nav{
+  font-family: "Kanit";
   --bs-nav-link-hover-color: var(--fb-green);
   --bs-nav-link-hover-color-rgb: var(--fb-green-rgb);
 }
@@ -48,6 +99,12 @@
 --bs-btn-bg-rgb: var(--fb-blue-rgb);
 --bs-btn-border-color: var(--fb-blue);
 --bs-btn-border-color-rgb: var(--fb-blue-rgb);
+--bs-btn-hover-bg: var(--fb-red);
+--bs-btn-hover-bg-rgb: var(--fb-red-rgb);
+--bs-btn-hover-border-color: var(--fb-red);
+--bs-btn-hover-border-color-rgb: var(--fb-red-rgb);
+--bs-btn-active-bg: var(--fb-light-blue);
+--bs-btn-active-bg-rgb: var(--fb-light-blue-rgb);
 font-family: "Kanit";
 }
 
@@ -58,9 +115,28 @@ font-family: "Kanit";
 --bs-btn-bg-rgb: var(--fb-red-rgb);
 --bs-btn-border-color: var(--fb-red);
 --bs-btn-border-color-rgb: var(--fb-red-rgb);
+--bs-btn-hover-bg: var(--fb-green);
+--bs-btn-hover-bg-rgb: var(--fb-green-rgb);
+--bs-btn-hover-border-color: var(--fb-green);
+--bs-btn-hover-border-color-rgb: var(--fb-green-rgb);
 font-family: "Kanit";
 }
 
+.btn-tertiary {
+  --bs-btn-tertiary: var(--fb-green);
+  --bs-btn-tertiary-rgb: var(--fb-green-rgb);
+   --bs-btn-bg: var(--fb-green);
+--bs-btn-bg-rgb: var(--fb-green-rgb);
+--bs-btn-border-color: var(--fb-green);
+--bs-btn-border-color-rgb: var(--fb-green-rgb);
+--bs-btn-hover-bg: var(--fb-red);
+--bs-btn-hover-bg-rgb: var(--fb-red-rgb);
+--bs-btn-active-bg: var(--fb-light-blue);
+--bs-btn-active-bg-rgb: var(--fb-light-blue-rgb);
+--bs-btn-hover-border-color: var(--fb-red);
+--bs-btn-hover-border-color-rgb: var(--fb-red-rgb);
+font-family: "Kanit";
+}
 
 h1, h2, h3, h4{
   font-family: "Kanit";
@@ -72,4 +148,65 @@ h5, p {
 
 .card-title{
   font-family: "kanit";
+}
+
+h1 {
+  font-size: 4rem;
+  
+}
+
+h2{
+  font-size: 3rem;
+}
+
+h6{
+  font-family: "Ubuntu";
+  font-weight: bold ;
+}
+
+.card-img-top{
+  width: 40%;
+  height: 40%;
+  padding: 1em;
+}
+
+li h6{
+  color: black;
+}
+
+footer ul li{
+  color: var(--bs-secondary)
+}
+footer h6 {
+  color: var(--bs-secondary)
+}
+
+.carousel-caption{
+  background-color: #EEEEEE;
+  position: absolute;
+  padding: 3rem;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+  margin: 0;
+}
+
+ .carousel-caption p {
+  max-width: 100%;
+  overflow-wrap:break-word;
+  color: #002a38;
+}
+
+.carousel-caption h4 {
+
+
+  color: #002a38;
+}
+
+.carousel-bg{
+  background-color: #EEEEEE;
 }
